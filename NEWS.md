@@ -1,5 +1,10 @@
 # admiralvaccine (development version)
 
+<details>
+<summary>Developer Notes</summary>
+- Updated to `{roxygen2}` 8.1.2. (#283)
+</details>
+
 # admiralvaccine 0.6.0
 
 ## Documentation
